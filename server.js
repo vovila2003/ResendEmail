@@ -29,7 +29,7 @@ app.post('/api/send-email', async (req, res) => {
 
     const { data, error } = await resend.emails.send({
       from: 'Acme <onboarding@resend.dev>',
-      to: 'hgiGamesSupprt@gmail.com',
+      to: 'hgigamessupprt@gmail.com',
       subject: subject,
       html: htmlBody,
     });
