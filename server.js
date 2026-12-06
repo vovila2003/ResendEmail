@@ -28,7 +28,7 @@ app.post('/api/send-email', async (req, res) => {
     const htmlBody = `<p>${safeBody}</p>`;
 
     const { data, error } = await resend.emails.send({
-      from: 'Acme <onboarding@resend.dev>'
+      from: 'Acme <onboarding@resend.dev>',
       to: 'hgiGamesSupprt@gmail.com',
       subject: subject,
       html: htmlBody,
