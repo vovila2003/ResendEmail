@@ -19,7 +19,7 @@ app.post('/api/send-email', async (req, res) => {
 
     const { data, error } = await resend.emails.send({
       from: 'Acme <onboarding@resend.dev>', // Временно используем тестовый адрес
-      to: 'vovila2003@yandex.ru',
+      to: 'hgiGamesSupprt@gmail.com',
       subject: subject,
       html: `<p>${body}</p>`,
     });
