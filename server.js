@@ -3,7 +3,7 @@ const express = require('express');
 const { Resend } = require('resend');
 
 const app = express();
-app.use(express.json()); // Разбор JSON-тел запросов
+app.use(express.json({ limit: '35mb' })); // Разбор JSON-тел запросов
 
 // Получение ключа из переменных окружения (настроенных на Render)
 const resend = new Resend(process.env.RESEND_API_KEY);
